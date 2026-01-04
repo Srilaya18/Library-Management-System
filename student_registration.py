@@ -38,12 +38,28 @@ def display_students():
         print(f"Year      : {info['Year']}")
 
 
+def search_student():
+    print("\n--- Search Student ---")
+    student_id = input("Enter Student ID to search: ")
+
+    if student_id in students:
+        info = students[student_id]
+        print("\nStudent Found ✅")
+        print(f"Student ID: {student_id}")
+        print(f"Name      : {info['Name']}")
+        print(f"Department: {info['Department']}")
+        print(f"Year      : {info['Year']}")
+    else:
+        print("❌ Student not found!")
+
+
 def main():
     while True:
         print("\n=== Library Management System ===")
         print("1. Register Student")
         print("2. View Students")
         print("3. Exit")
+        print("4. Search Student")   # NEW OPTION
 
         choice = input("Enter your choice: ")
 
@@ -54,6 +70,8 @@ def main():
         elif choice == "3":
             print("👋 Exiting system...")
             break
+        elif choice == "4":
+            search_student()
         else:
             print("❌ Invalid choice, try again!")
 
