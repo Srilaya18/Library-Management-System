@@ -22,6 +22,7 @@ def register_student():
     }
 
     print("✅ Student registered successfully!")
+    print("Registration success")
 
 
 def display_students():
